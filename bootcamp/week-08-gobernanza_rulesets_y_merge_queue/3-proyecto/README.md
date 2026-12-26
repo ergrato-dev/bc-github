@@ -4,6 +4,12 @@
 > recuerde. Las aplica la plataforma, y están escritas como código en tu propio
 > repositorio.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Convertir los acuerdos de la Semana 07 en reglas técnicas que no se pueden

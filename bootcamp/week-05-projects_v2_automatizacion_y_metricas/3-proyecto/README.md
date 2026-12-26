@@ -3,6 +3,12 @@
 > Al terminar, el tablero se mantiene solo y cada lunes aparece un informe con
 > cómo va el proyecto.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Automatizar la entrada de trabajo al project y montar el circuito de métricas:

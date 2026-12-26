@@ -4,6 +4,12 @@
 > mergear. Los ejecuta la plataforma, en tres versiones, y el ruleset no deja
 > pasar nada si fallan.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Montar el CI real del proyecto: tests en matriz, caché de dependencias,

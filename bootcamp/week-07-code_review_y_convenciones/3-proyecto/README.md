@@ -3,6 +3,12 @@
 > Al terminar, tu repositorio no depende de que alguien recuerde cómo se hacen
 > las cosas: está escrito, y buena parte se comprueba solo.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Dejar por escrito y automatizado el contrato del proyecto: convención de

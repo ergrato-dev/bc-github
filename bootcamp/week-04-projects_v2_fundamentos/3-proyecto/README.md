@@ -3,6 +3,12 @@
 > Al terminar, tu backlog deja de ser una lista de issues y pasa a ser un plan
 > que se puede mirar de cuatro formas distintas.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Montar el Project v2 de tu proyecto: campos propios, iteraciones, cuatro vistas

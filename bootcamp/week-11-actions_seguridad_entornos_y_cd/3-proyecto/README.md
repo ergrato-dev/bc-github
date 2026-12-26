@@ -4,6 +4,12 @@
 > termina cuando hay algo publicado en internet, se sabe qué versión es, quién
 > autorizó su publicación y cómo se vuelve atrás.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Convertir el CI de las semanas 09 y 10 en un pipeline de entrega continua con

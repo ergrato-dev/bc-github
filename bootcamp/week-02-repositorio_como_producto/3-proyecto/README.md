@@ -3,6 +3,12 @@
 > Al terminar, tu repositorio se explica solo: alguien que llega de fuera sabe
 > qué es, cómo empezar y cómo contribuir, sin preguntarte nada.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Llevar el perfil de comunidad al 100%, normalizar el comportamiento de Git con

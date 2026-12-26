@@ -3,6 +3,12 @@
 > Al terminar, tu repositorio tiene un backlog que se puede leer, filtrar y
 > repartir. No una lista de recordatorios.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Construir el backlog inicial de tu proyecto: formularios de entrada, taxonomía
