@@ -21,6 +21,8 @@
 > The course material itself (theory, exercises, glossaries) is written in
 > **Spanish**. This file is an English overview of the program.
 
+> 🚧 **Under construction: 15 of 21 weeks published.** Weeks 01 to 15 are available today; the rest are pending and their syllabus may change.
+
 ## 📋 Overview
 
 A **21-week (~5 months)** bootcamp on **GitHub as an engineering platform** —

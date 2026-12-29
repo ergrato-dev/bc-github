@@ -17,6 +17,8 @@
 
 ---
 
+> 🚧 **En construcción: 15 de 21 semanas publicadas.** Hoy están disponibles las semanas 01 a 15; el resto está pendiente y su temario puede cambiar.
+
 ## 📋 Descripción
 
 Bootcamp de **21 semanas (~5 meses)** sobre **GitHub como plataforma de
